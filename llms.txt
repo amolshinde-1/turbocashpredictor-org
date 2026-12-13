@@ -1,0 +1,31 @@
+# TurboCash Predictor Maths Check
+
+> TurboCash Predictor Maths Check examines TurboCash Predictor with prediction-market maths. Independent; affiliate-funded.
+
+## Facts (checked 11 December 2026)
+- Expected value per share = probability − price − fee.
+- Polymarket and Kalshi taker fees scale with p × (1 − p), peaking at 50 cents.
+- TurboCash Predictor: $97 one-time (reported), 60-day refund.
+- A headline pattern has no proven edge.
+
+## Pages
+- [Home](https://turbocashpredictor-org.vercel.app/): TurboCash Predictor tested against prediction-market maths: implied probability, expected value, fees and sizing, plus the $97 price and 60-day refund.
+- [Expected value of a prediction market trade](https://turbocashpredictor-org.vercel.app/blog/expected-value-of-a-prediction-market-trade/): How to calculate the expected value of a prediction-market trade: probability, price, fees and why a positive edge needs your estimate to beat the market's.
+- [How fees change your break-even](https://turbocashpredictor-org.vercel.app/blog/how-fees-change-your-break-even/): The taker-fee formula used by Polymarket and Kalshi peaks at 50 cents. How fees change the win rate you need to break even, with worked examples.
+- [Position sizing and the Kelly criterion](https://turbocashpredictor-org.vercel.app/blog/position-sizing-and-the-kelly-criterion/): How much to put on one prediction-market trade: the Kelly criterion, why most people should use a fraction of it, and a simple fixed-percentage alternative.
+- [Base rates and forecasting](https://turbocashpredictor-org.vercel.app/blog/base-rates-and-forecasting/): Base rates are how often something like this usually happens. Why forecasters start there before reading the news, with prediction-market examples.
+- [The 4-Word Headline Pattern](https://turbocashpredictor-org.vercel.app/focus-areas/four-word-headline-pattern/): Does TurboCash Predictor's 4-word headline pattern improve your probability estimate? What it would need to show, mathematically.
+- [Polymarket Basics](https://turbocashpredictor-org.vercel.app/focus-areas/polymarket-basics/): Polymarket pricing maths: shares from 0 to 100 cents, $1 payouts, implied probability and the taker fee formula.
+- [Risk and Bankroll Limits](https://turbocashpredictor-org.vercel.app/focus-areas/risk-and-bankroll-limits/): Position sizing for prediction markets: Kelly fraction (q − p)/(1 − p), why to use a fraction, and flat 1–2% rules.
+- [The Bonus Wealth Guides](https://turbocashpredictor-org.vercel.app/focus-areas/bonus-wealth-guides/): TurboCash Predictor's two bonus guides, Passive Wealth Protocol and The Wealth Firewall, viewed with a numbers-first lens.
+- [What Is It](https://turbocashpredictor-org.vercel.app/product-overview/): TurboCash Predictor overview from a maths angle: a headline pattern for choosing Polymarket markets, and the equation that decides whether it pays.
+- [How It Works](https://turbocashpredictor-org.vercel.app/how-it-works/): How TurboCash Predictor's headline method works, and why its value depends entirely on improving your probability estimate over the market price.
+- [Benefits](https://turbocashpredictor-org.vercel.app/benefits/): TurboCash Predictor's measurable benefits: focus, structure, low fixed cost and a refund, plus the benefit it can't show, a positive edge.
+- [TurboCash Predictor Review](https://turbocashpredictor-org.vercel.app/turbocash-predictor-review/): TurboCash Predictor reviewed with prediction-market maths: an organising routine with no demonstrated edge, in markets where fees make break-even harder.
+- [Pros and Cons](https://turbocashpredictor-org.vercel.app/pros-and-cons/): TurboCash Predictor pros and cons, numbers first: low fixed cost and refund versus no edge data, fee drag and fast-priced public news.
+- [Price](https://turbocashpredictor-org.vercel.app/price/): TurboCash Predictor costs $97 once (reported). What that equals in taker fees, plus bonuses and the 60-day refund window.
+- [Where to Buy](https://turbocashpredictor-org.vercel.app/where-to-buy/): Buy TurboCash Predictor only through the official theturbocashpredictor.com page. Avoid look-alikes describing different products.
+- [Alternatives](https://turbocashpredictor-org.vercel.app/alternatives/): Free alternatives to TurboCash Predictor: an EV calculator, a calibration log, base-rate research and paper trading. Same risks, no cost.
+- [FAQ](https://turbocashpredictor-org.vercel.app/faq/): Maths answers about TurboCash Predictor: expected value, fees, break-even, Kelly sizing, calibration, price and refund.
+- [Focus Areas](https://turbocashpredictor-org.vercel.app/focus-areas/): TurboCash Predictor's four focus areas examined with numbers: the headline pattern, Polymarket pricing, position sizing and the bonuses.
+- [Blog](https://turbocashpredictor-org.vercel.app/blog/): Expected value, fee break-even, the Kelly criterion and base rates, calculated for prediction markets.
